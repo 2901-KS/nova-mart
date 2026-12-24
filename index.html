@@ -1,0 +1,1108 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA MART — Thoughtful Finds for Modern Living</title>
+  <meta name="description" content="Discover thoughtfully curated tech, homeware, apparel and everyday essentials at NOVA MART. Shop the edit, find your favourites and build your bag.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF5A1F',
+        'on-accent': '#0F1E36',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#0F1E36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#223149',
+        'light-on-primary-container': '#ECF0FF',
+        'light-secondary': '#AE3200',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF5A1F',
+        'light-on-secondary-container': '#0F1E36',
+        'light-tertiary': '#5C4220',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDE',
+        'light-on-tertiary-container': '#2A1700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8F5',
+        'light-on-background': '#0F1E36',
+        'light-surface': '#FAF8F5',
+        'light-surface-dim': '#EAE8E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#0F1E36',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#E1E2EA',
+        'light-inverse-surface': '#0F1E36',
+        'light-inverse-on-surface': '#FAF8F5',
+        'light-inverse-primary': '#B8C7E6',
+        'dark-primary': '#B8C7E6',
+        'dark-on-primary': '#0F1E36',
+        'dark-primary-container': '#223149',
+        'dark-on-primary-container': '#ECF0FF',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5E1700',
+        'dark-secondary-container': '#FD591E',
+        'dark-on-secondary-container': '#1E0300',
+        'dark-tertiary': '#E6C094',
+        'dark-on-tertiary': '#432C0C',
+        'dark-tertiary-container': '#2E1A00',
+        'dark-on-tertiary-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1E36',
+        'dark-on-background': '#FAF8F5',
+        'dark-surface': '#0F1E36',
+        'dark-surface-dim': '#0C1B33',
+        'dark-surface-bright': '#223149',
+        'dark-surface-container-lowest': '#0A1426',
+        'dark-surface-container-low': '#162642',
+        'dark-surface-container': '#1D2E4D',
+        'dark-surface-container-high': '#263859',
+        'dark-surface-container-highest': '#304469',
+        'dark-on-surface': '#FAF8F5',
+        'dark-surface-variant': '#394761',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#394761',
+        'dark-inverse-surface': '#FAF8F5',
+        'dark-inverse-on-surface': '#0F1E36',
+        'dark-inverse-primary': '#0F1E36',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['60px', { lineHeight: '66px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    dialog::backdrop {
+      background-color: rgba(15, 30, 54, 0.45);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased selection:bg-accent selection:text-on-accent" data-stitch-vh="min-h-screen===min-h-screen">
+
+  <!-- 1. Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary py-2.5 px-gutter-lg">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-primary mx-auto text-center">
+        <span data-design-text-token="body-sm">Free express delivery across India above ₹999</span>
+        <span class="mx-2 text-light-outline" aria-hidden="true">•</span>
+        <span data-design-text-token="body-sm">Use code</span>
+        <span class="font-mono text-mono-sm bg-accent text-on-accent px-2 py-0.5 rounded-sm ml-1" data-design-text-token="mono-sm">NOVA15</span>
+        <span class="ml-1" data-design-text-token="body-sm">for 15% off your first order</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- 2. Responsive Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-3.5 flex items-center justify-between gap-gutter-lg">
+      <!-- Left: Mobile Menu Trigger + Brand Logo -->
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <button id="open-mobile-nav-btn" type="button" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+          <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center relative overflow-hidden">
+            <span class="w-3.5 h-3.5 rounded-full bg-accent"></span>
+          </span>
+          <span class="font-headline text-headline-sm tracking-tight text-light-on-surface" data-design-text-token="headline-sm">NOVA MART</span>
+        </a>
+      </div>
+
+      <!-- Center: Category Links -->
+      <nav aria-label="Primary categories" class="hidden lg:flex items-center gap-gutter-lg shrink-0">
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Electronics</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Home &amp; Living</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Fashion</a>
+        <a href="#trending" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Trending</a>
+        <a href="#bestsellers" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Best Sellers</a>
+      </nav>
+
+      <!-- Right: Search Bar + Account + Cart -->
+      <div class="flex items-center gap-gutter-sm flex-1 justify-end max-w-md">
+        <!-- COMPONENT: input-field-search -->
+        <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative hidden sm:flex items-center w-full max-w-xs">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Search products</span>
+          <span class="material-symbols-outlined absolute left-3.5 text-title-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+          <input id="desktop-search-input" type="search" placeholder="Search audio, ceramics, apparel..." class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-low pl-10 pr-4 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-2 focus:ring-accent focus:outline-none">
+        </label>
+
+        <!-- Account Button -->
+        <button type="button" aria-label="Account profile" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </button>
+
+        <!-- Cart Trigger Button with Live Numeric Badge -->
+        <button id="open-cart-btn" type="button" aria-label="Open shopping bag" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <!-- COMPONENT: badge-numeric -->
+          <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-accent text-on-accent font-label text-label-sm tabular-nums shadow-sm">
+            <span data-design-text-token="label-sm">2</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="sm:hidden px-gutter-lg py-3 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <label class="relative flex items-center">
+      <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+      <input id="mobile-search-input" type="search" aria-label="Search products" placeholder="Search the NOVA collection..." class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-low pl-10 pr-4 py-2.5 font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-accent focus:outline-none">
+    </label>
+  </div>
+
+  <main id="top">
+    <!-- 3. Large Editorial Hero Banner -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-gutter-lg pb-section-sm">
+      <div class="relative rounded-xl overflow-hidden bg-light-primary min-h-[520px] flex items-center shadow-md">
+        <img src="images/image_1.png" alt="Sunlit modern Indian living space featuring NOVA MART curated homeware and wireless audio" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/75 to-light-primary/20"></div>
+
+        <div class="relative z-10 max-w-xl p-gutter-xl md:p-12 flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start bg-accent text-on-accent px-3.5 py-1.5 rounded-full">
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Festive Edit • Up to 30% Off</span>
+          </div>
+
+          <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+            Thoughtful objects for modern Indian living.
+          </h1>
+
+          <p class="font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty" data-design-text-token="body-lg">
+            Discover precision-crafted audio, artisanal Jaipur ceramics, and everyday carry designed for clarity, warmth, and lasting utility.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-accent -->
+            <a href="#trending" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change hover:bg-light-secondary hover:text-light-on-secondary">
+              <span data-design-text-token="label-lg">Shop Collection</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#categories" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-light-on-primary/30 bg-light-primary/70 text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Explore Categories</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Shop by Category -->
+    <section id="categories" class="max-w-7xl mx-auto px-gutter-lg py-section-sm">
+      <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <p class="font-label text-label-sm text-light-secondary uppercase mb-1" data-design-text-token="label-sm">Curated Departments</p>
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Shop by Category</h2>
+        </div>
+        <a href="#trending" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary inline-flex items-center gap-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">View all collections</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+        <!-- Category 1 -->
+        <a href="#trending" data-filter-category="Audio" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-shadow duration-state-change hover:shadow-md">
+          <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-low">
+            <img src="images/image_2.png" alt="Audio and smart electronics flat-lay" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Audio &amp; Tech</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">36 essentials</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <!-- Category 2 -->
+        <a href="#bestsellers" data-filter-category="Home & Living" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-shadow duration-state-change hover:shadow-md">
+          <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-low">
+            <img src="images/image_3.png" alt="Handcrafted ceramic dinnerware and cotton throw" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Home &amp; Living</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">54 curated pieces</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <!-- Category 3 -->
+        <a href="#trending" data-filter-category="Apparel & Carry" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-shadow duration-state-change hover:shadow-md">
+          <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-low">
+            <img src="images/image_4.png" alt="Indigo linen shirt and leather tote bag" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Apparel &amp; Carry</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">42 everyday staples</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <!-- Category 4 -->
+        <a href="#bestsellers" data-filter-category="Botanical Wellness" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group block rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm transition-shadow duration-state-change hover:shadow-md">
+          <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-low">
+            <img src="images/image_5.png" alt="Botanical skincare serums and sandalwood incense" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Botanical Wellness</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">28 apothecary goods</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. Trending Products Section -->
+    <section id="trending" class="max-w-7xl mx-auto px-gutter-lg py-section-sm">
+      <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <p class="font-label text-label-sm text-light-secondary uppercase mb-1" data-design-text-token="label-sm">Most Loved This Week</p>
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Trending Now</h2>
+        </div>
+        <span id="product-results-status" class="font-body text-body-md text-light-on-surface-variant" aria-live="polite">Showing 4 curated arrivals</span>
+      </div>
+
+      <div id="trending-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Populated dynamically from shared product catalog -->
+      </div>
+    </section>
+
+    <!-- 6. Special Promotional Banner -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-sm">
+      <div class="rounded-xl overflow-hidden bg-light-primary text-light-on-primary grid grid-cols-1 lg:grid-cols-12 items-stretch shadow-md">
+        <div class="lg:col-span-6 p-gutter-xl md:p-12 flex flex-col justify-center gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start bg-accent text-on-accent px-3 py-1 rounded-full">
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Limited Time Offer</span>
+          </div>
+          <h2 class="font-display text-display-md text-light-on-primary text-balance" data-design-text-token="display-md">
+            The Festive Gifting Edit: Extra ₹500 off orders above ₹4,999.
+          </h2>
+          <p class="font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty" data-design-text-token="body-lg">
+            Complimentary signature navy gift wrapping and handwritten notes on all curated sets. Apply code
+            <span class="font-mono text-mono-sm bg-light-primary-container text-light-on-primary px-2 py-0.5 rounded-sm" data-design-text-token="mono-sm">FESTIVE500</span>
+            at checkout.
+          </p>
+          <div class="pt-gutter-sm">
+            <a href="#bestsellers" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change hover:bg-light-secondary hover:text-light-on-secondary">
+              <span data-design-text-token="label-lg">Shop Gift Sets</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6 min-h-[300px] relative">
+          <img src="images/image_6.png" alt="NOVA MART signature navy and electric orange festive gift boxes with brass candle holder" class="w-full h-full object-cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Best Sellers Product Section -->
+    <section id="bestsellers" class="max-w-7xl mx-auto px-gutter-lg py-section-sm">
+      <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <p class="font-label text-label-sm text-light-secondary uppercase mb-1" data-design-text-token="label-sm">Customer Favourites</p>
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Best Sellers</h2>
+        </div>
+        <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Top-rated across India</span>
+      </div>
+
+      <div id="bestsellers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Populated dynamically from shared product catalog -->
+      </div>
+    </section>
+
+    <!-- 8. Why Shop With Us Section -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-sm">
+      <div class="mb-gutter-lg">
+        <p class="font-label text-label-sm text-light-secondary uppercase mb-1" data-design-text-token="label-sm">The NOVA MART Standard</p>
+        <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Why Shop With Us</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Pillar 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="w-11 h-11 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-secondary shrink-0">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">local_shipping</span>
+            </span>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Free Express Delivery</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">19,000+ Indian pin codes</p>
+            </div>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Complimentary doorstep shipping on every order above ₹999 with real-time SMS &amp; WhatsApp tracking.
+          </p>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="w-11 h-11 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-secondary shrink-0">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">verified_user</span>
+            </span>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">100% Secure Payments</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">UPI, RuPay, Cards &amp; No-Cost EMI</p>
+            </div>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            256-bit encrypted checkout supporting instant UPI, major Indian bank cards, and flexible EMI plans.
+          </p>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center gap-gutter-sm">
+            <span class="w-11 h-11 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-secondary shrink-0">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">autorenew</span>
+            </span>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">14-Day Easy Returns</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Doorstep pickup &amp; instant refund</p>
+            </div>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Changed your mind? Schedule a free reverse pickup in two taps and receive your refund within 24 hours.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. Newsletter Subscription Section -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-sm pb-section-lg">
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl md:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-xl">
+        <div class="max-w-lg flex flex-col gap-gutter-xs">
+          <p class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Insider Access</p>
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Join the NOVA MART Journal
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Early access to limited-run Indian craft collaborations, seasonal drops, and ₹300 off your next order.
+          </p>
+        </div>
+
+        <form id="newsletter-form" class="w-full max-w-md flex flex-col gap-gutter-sm">
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex-1">
+              <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Email address</span>
+              <input id="newsletter-email" type="email" required placeholder="you@example.in" class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-accent focus:outline-none">
+            </label>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shrink-0">
+              <span data-design-text-token="label-lg">Subscribe</span>
+            </button>
+          </div>
+          <p id="newsletter-feedback" class="font-body text-body-sm text-success hidden" data-design-text-token="body-sm">
+            Welcome to NOVA MART! Check your inbox for your ₹300 welcome voucher.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Professional Footer -->
+  <footer class="bg-light-primary text-light-on-primary pt-section-sm pb-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-lg">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-section-sm border-b border-light-on-primary/15">
+        <!-- Brand Column -->
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-md bg-light-on-primary text-light-primary flex items-center justify-center">
+              <span class="w-3 h-3 rounded-full bg-accent"></span>
+            </span>
+            <span class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">NOVA MART</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container max-w-xs text-pretty" data-design-text-token="body-md">
+            Modern Indian retail for thoughtful electronics, handcrafted homeware, and everyday essentials.
+          </p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#top" aria-label="NOVA MART Instagram" class="w-9 h-9 rounded-full bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"></path></svg>
+            </a>
+            <a href="#top" aria-label="NOVA MART X" class="w-9 h-9 rounded-full bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+            </a>
+            <a href="#top" aria-label="NOVA MART YouTube" class="w-9 h-9 rounded-full bg-light-primary-container flex items-center justify-center text-light-on-primary hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81ZM9.75 15.57V8.43L15.82 12l-6.07 3.57Z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Shop Links -->
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Shop</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary-container">
+            <li><a href="#categories" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Audio &amp; Tech</a></li>
+            <li><a href="#categories" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Home &amp; Living</a></li>
+            <li><a href="#categories" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Apparel &amp; Carry</a></li>
+            <li><a href="#bestsellers" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Best Sellers</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Customer Care</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary-container">
+            <li><a href="#top" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Track Your Order</a></li>
+            <li><a href="#top" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">14-Day Returns &amp; Refunds</a></li>
+            <li><a href="#top" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Warranty &amp; Support</a></li>
+            <li><a href="#top" class="hover:text-light-on-primary transition-colors" data-design-text-token="body-md">Shipping Across India</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Contact</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary-container">
+            <li data-design-text-token="body-md">care@novamart.in</li>
+            <li class="tabular-nums" data-design-text-token="body-md">+91 80 4568 2900</li>
+            <li data-design-text-token="body-md">100 Feet Road, Indiranagar, Bengaluru 560038</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-light-on-primary-container">
+        <p data-design-text-token="body-sm">© 2026 NOVA MART Retail Pvt. Ltd. All rights reserved.</p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#top" class="hover:text-light-on-primary" data-design-text-token="body-sm">Privacy Policy</a>
+          <a href="#top" class="hover:text-light-on-primary" data-design-text-token="body-sm">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Responsive Mobile Navigation Drawer (Left) -->
+  <!-- COMPONENT: drawer-left -->
+  <dialog id="mobile-nav-drawer" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="left" aria-labelledby="mobile-nav-title" class="m-0 h-full max-h-none w-80 bg-light-surface-container-lowest text-light-on-surface p-gutter-lg shadow-xl border-r border-light-outline-variant">
+    <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+      <h2 id="mobile-nav-title" class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">NOVA MART Menu</h2>
+      <button id="close-mobile-nav-btn" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-light-surface-container text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="#categories" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-2 px-2 rounded-sm hover:bg-light-surface-container-low" data-design-text-token="body-lg">Electronics &amp; Audio</a>
+      <a href="#categories" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-2 px-2 rounded-sm hover:bg-light-surface-container-low" data-design-text-token="body-lg">Home &amp; Living</a>
+      <a href="#categories" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-2 px-2 rounded-sm hover:bg-light-surface-container-low" data-design-text-token="body-lg">Apparel &amp; Carry</a>
+      <a href="#trending" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-2 px-2 rounded-sm hover:bg-light-surface-container-low" data-design-text-token="body-lg">Trending Now</a>
+      <a href="#bestsellers" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-2 px-2 rounded-sm hover:bg-light-surface-container-low" data-design-text-token="body-lg">Best Sellers</a>
+    </nav>
+  </dialog>
+
+  <!-- Interactive Shopping Cart Drawer (Right) — Supports Empty & Populated States -->
+  <!-- COMPONENT: drawer-right -->
+  <dialog id="cart-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="cart-drawer-title" class="m-0 ml-auto h-full max-h-none w-full max-w-md bg-light-surface-container-lowest text-light-on-surface p-0 shadow-xl border-l border-light-outline-variant">
+    <div class="flex flex-col h-full min-h-screen" data-stitch-vh="min-h-screen===min-h-screen">
+      <header class="flex items-center justify-between p-gutter-lg border-b border-light-outline-variant shrink-0">
+        <div class="flex items-center gap-gutter-sm">
+          <h2 id="cart-drawer-title" class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Your Shopping Bag</h2>
+          <span id="drawer-cart-pill" class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2 items</span>
+        </div>
+        <button id="close-cart-btn" type="button" aria-label="Close cart" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-light-surface-container text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <!-- Empty Cart State -->
+      <div id="cart-empty-state" class="flex-1 flex flex-col items-center justify-center text-center p-gutter-xl gap-gutter-md" hidden>
+        <div class="w-16 h-16 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">shopping_bag</span>
+        </div>
+        <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Your bag is empty</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">
+          Looks like you haven&#39;t added anything yet. Explore our curated Indian lifestyle &amp; tech essentials.
+        </p>
+        <button id="empty-continue-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+          <span data-design-text-token="label-lg">Continue Shopping</span>
+        </button>
+      </div>
+
+      <!-- Populated Cart State -->
+      <div id="cart-populated-state" class="flex-1 flex flex-col justify-between overflow-hidden">
+        <div class="p-gutter-lg bg-light-surface-container-low border-b border-light-outline-variant shrink-0">
+          <div class="flex items-center justify-between gap-gutter-sm mb-1.5">
+            <span class="font-label text-label-sm text-success inline-flex items-center gap-1" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+              Free express delivery on orders above ₹999
+            </span>
+            <button id="clear-cart-btn" type="button" class="font-label text-label-sm text-light-on-surface-variant underline hover:text-light-on-surface" data-design-text-token="label-sm">
+              Clear bag
+            </button>
+          </div>
+        </div>
+
+        <ul id="cart-items-list" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Cart items rendered by JS -->
+        </ul>
+
+        <footer class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-gutter-md shrink-0">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Subtotal (incl. GST)</span>
+            <span id="cart-subtotal" class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹6,998</span>
+          </div>
+          <button id="checkout-btn" type="button" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-light-secondary hover:text-light-on-secondary transition-colors">
+            <span data-design-text-token="label-lg">Proceed to Checkout</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </footer>
+      </div>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="edd6e3d1f689cbe1===../../images/prod_headphones.jpg|||89d6450c703c4909===../../images/prod_kettle.jpg|||4f59f7bd719bd6e6===../../images/prod_lamp.jpg|||e41f19e7a75a21b6===../../images/prod_backpack.jpg|||68811af7fd9adb82===../../images/prod_watch.jpg|||bfe0b7f59033aae6===../../images/prod_dinnerware.jpg|||030d6a563e60f6e6===../../images/prod_speaker.jpg|||9f1ce59594b16c9c===../../images/prod_airpurifier.jpg">
+    (function () {
+      const PRODUCTS = [
+        {
+          id: "boat-nirvana",
+          section: "trending",
+          category: "Audio",
+          title: "boAt Nirvana Studio ANC",
+          rating: "4.8",
+          discount: "25% OFF",
+          price: 4499,
+          originalPrice: 5999,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrC1zkCkqXyvKD0_KndsxJTHg81pX-dlybWfWwCdS6B7rvVW9iJHbR_CpgKFzV2o4aCaOUHbkr2honpk7QVxY-H4OH5R9TP07NelfF6-ru2YUIX5BgYHxVSCBoAnU_G0wPmnhuZYpUerj3JGr8JOWGzU87iRixJhxzUSic_wF5naTr4rm0CxtDa0FPGHQ7z-7CKbBiYqLxOo0ExyONEmIwb81duV8ZXtnLsz19iT9piNHlvDE1WS3xPOkQ"
+        },
+        {
+          id: "bluetokai-kettle",
+          section: "trending",
+          category: "Kitchen",
+          title: "Blue Tokai Gooseneck Kettle",
+          rating: "4.9",
+          discount: "21% OFF",
+          price: 3299,
+          originalPrice: 4199,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrAixBKjvn-pNbIxXE2p1dLobKweT69oHp-5AOj3s0UPEdnGkgywvg69DxxA_XcN2j9w0ozWtb_5jxLqnhKN0H72ekeN8UpDEkykZRkdel9XCZJnjllld4SIgl5ZOB_Qy3LXmfinDO23wcYphBolEmAtMjKA0qb18mRivYw2Y7zq5tDTa9tDPwiL09aJNwODGuZZJ-WveUHCv_XShfnLih900ooSbqH3sKuu7Yz7HKLJ1bG9phE"
+        },
+        {
+          id: "jaipur-lamp",
+          section: "trending",
+          category: "Lighting",
+          title: "Jaipur Brass & Terracotta Lamp",
+          rating: "4.7",
+          discount: "20% OFF",
+          price: 2799,
+          originalPrice: 3499,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrB1cTv2LX5UpKd9micq2Cz_XF90kH6Rxy7nRTR-N4R__89LUFbMMbQqMIPMfTmsITq-a6y-KdgcKZXoes8k0p9G7o2SV7bNU0d4mh2GzyWrLWsMHYLO---ao8jcNP-wB6Fj1R85YgOzSVz0B4Qhtu13PEKfPC2BfvoXh98-vljhgys8AOgpD3g8phkWRiYlwVr17mqAld7Qys5Oxaim5r8rfxW368SE8DjeCTCmHR8gEL8"
+        },
+        {
+          id: "mokobara-backpack",
+          section: "trending",
+          category: "Carry",
+          title: "Mokobara Transit Backpack 22L",
+          rating: "4.8",
+          discount: "23% OFF",
+          price: 4999,
+          originalPrice: 6499,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrCQyudKAo2232XxEr3OfFBAp7yxvLxrQMLfGNsjxSdbZyH7NTVTeFk5GqSZxDe9HOqWZYC9oxhWH8zkhnWVpiPGl_m0AQTKob-gpY7jBQnKVpYXleRN4FSUSFQzcLn1Lp6JQ_GQ1Dl9NwZWnf3SOZ_-IBrOyfjqdfvX_1t1RBZhTzVPLbWfwjxGpLi8P2wU4NLcCUnITNrEColxaF79m1hniIkQKlRe6DvuQx1kY0eYEE6Lf--B5Q"
+        },
+        {
+          id: "noise-colorfit",
+          section: "bestsellers",
+          category: "Wearables",
+          title: "Noise ColorFit Pro 5 AMOLED",
+          rating: "4.7",
+          discount: "37% OFF",
+          price: 3799,
+          originalPrice: 5999,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrDJFjOl-YieZuCBemUw9975nojIz6BWekFh8lWvehOdXcuN8f9HMrXmLJYKNmt6emG8Erg4zzZUCgpoLIkAvFgdrtk8vg5pGsm9JPaXbjTlaoMeL04aYi7LzDD_rHet2Pt7rDdrAdZwei1sJTyOMiD7eOI1qKUQP3LbslV5Uwk-ceXunR0Pk57kJV-KxChl4uX1HF69lT0NrIMLVceyMMrkXyYMeDxt-tU0dKHH-zKDg-9CFw"
+        },
+        {
+          id: "ellementry-dinnerware",
+          section: "bestsellers",
+          category: "Dining",
+          title: "Ellementry Stoneware 6-Pc Set",
+          rating: "4.9",
+          discount: "22% OFF",
+          price: 2499,
+          originalPrice: 3199,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrCOq4Eu6UvgRpbBiScnu_LLSj3EyeTHZzgf-6cmlzhg7vK00rXUaDy8-RzmlDrGShvHPz6dS5hPOxtZZ9FdRjcfezI10oLRGnkiUAFETWhzCUjYyuW82BiyZHObD2c7DlEgfhPGNri-1OYPhMTP85Er2B9o10PHHkpFD8oYYsb8RiyR8jsKC_pyysgyY_7Y36zkdNQe_nxqcwsD_zRLqK6-7A3pi58Y55mJVKVFhZ2Fkpkk46ryCGUUlQ"
+        },
+        {
+          id: "tribit-speaker",
+          section: "bestsellers",
+          category: "Audio",
+          title: "Tribit StormBox Mini Speaker",
+          rating: "4.8",
+          discount: "25% OFF",
+          price: 2999,
+          originalPrice: 3999,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrBodNQyGQVd0k47HuROgPQ-cX1HncgKdldKjGmXDb6BTp5RQ4smRxlgb93TeCGAND-L_Z1xh941OuXKz2m7xuvAMXrqHbvm6lOcZcr2ZKmnrRvsdmWkr3379RcJ8Ne6Wx2Yqz7avFha-6KC6TCGf1m84XtfM3Ncn36eCZVhwlZ-TqKl6h2CVyZdb52qDZk6zsCsXvv9yS_eSXCzUI5HByjA-uVGpzdfb9bfXMhXNXKkK9l1NZd-"
+        },
+        {
+          id: "atomberg-purifier",
+          section: "bestsellers",
+          category: "Home Tech",
+          title: "Atomberg PureAir Smart HEPA",
+          rating: "4.6",
+          discount: "23% OFF",
+          price: 8499,
+          originalPrice: 10999,
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrC8i3kDx8dPB3_Fhh3ONYOPIJb08xXLVFHT8JXJOIfN7MWl5u9ZCdzMv_PtR5Y3tNhDEWLt5Tf3kQt-j1MkdinnLRhF42uv_FqKfer-TOuRComZqaJKZPa_JR8QSco8ykpWaEbyzg40IE95fYyRy_yUKWekRw8-AlhtJ4RsZVLN7nWhtlRvQJvknoaGbNxJT8N52Os87CcAmkulR_Z2OE4Eg4hSi6RvbB6Oz5Onqo1KvVABCTS2RKCzk7Y"
+        }
+      ];
+
+      const CART_STORAGE_KEY = "nova-mart-cart-v1";
+      let cart = [];
+      try {
+        const savedCart = JSON.parse(localStorage.getItem(CART_STORAGE_KEY) || "[]");
+        if (Array.isArray(savedCart)) {
+          cart = savedCart
+            .filter(function (item) {
+              return item && PRODUCTS.some(function (p) { return p.id === item.id; });
+            })
+            .map(function (item) {
+              return { id: item.id, qty: Math.max(1, Math.min(99, Number(item.qty) || 1)) };
+            });
+        }
+      } catch (error) {
+        cart = [];
+      }
+
+      function saveCart() {
+        try {
+          localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+        } catch (error) {
+          // The cart remains usable for this session if browser storage is unavailable.
+        }
+      }
+
+      function formatINR(num) {
+        return "₹" + num.toLocaleString("en-IN");
+      }
+
+      function createProductCard(product) {
+        const article = document.createElement("article");
+        article.setAttribute("data-component-id", "card-action");
+        article.setAttribute("data-component-type", "card");
+        article.setAttribute("data-component-variant", "action");
+        article.className = "bg-light-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-light-outline-variant flex flex-col h-full transition-shadow duration-state-change hover:shadow-md";
+
+        article.innerHTML = `
+          <div class="relative bg-light-surface-container-low aspect-[4/3] overflow-hidden">
+            <img src="${product.image}" alt="${product.title}" class="w-full h-full object-cover">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm">
+              <span data-design-text-token="label-sm">${product.discount}</span>
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">${product.category}</span>
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md text-accent" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  ${product.rating}
+                </span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${product.title}</h3>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm mt-auto pt-gutter-xs">
+              <span class="font-headline text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">${formatINR(product.price)}</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">${formatINR(product.originalPrice)}</span>
+            </div>
+            <footer class="pt-gutter-sm">
+              <button type="button" data-add-id="${product.id}" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                <span data-design-text-token="label-lg">Add to Cart</span>
+              </button>
+            </footer>
+          </div>
+        `;
+        return article;
+      }
+
+      let activeCategory = "";
+      let activeSearch = "";
+
+      function matchesProduct(product) {
+        const query = activeSearch.trim().toLowerCase();
+        const haystack = [product.title, product.category, product.discount].join(" ").toLowerCase();
+        if (query && !haystack.includes(query)) return false;
+
+        if (!activeCategory) return true;
+        if (activeCategory === "Audio") return product.category === "Audio";
+        if (activeCategory === "Home & Living") {
+          return ["Kitchen", "Lighting", "Dining", "Home Tech"].includes(product.category);
+        }
+        if (activeCategory === "Apparel & Carry") {
+          return ["Carry", "Wearables"].includes(product.category);
+        }
+        // The wellness department is part of the brand story; no wellness SKU is
+        // currently in this small demo catalogue, so show a helpful empty state.
+        if (activeCategory === "Botanical Wellness") return false;
+        return true;
+      }
+
+      function renderProductGrids() {
+        const trendingGrid = document.getElementById("trending-grid");
+        const bestsellersGrid = document.getElementById("bestsellers-grid");
+        const status = document.getElementById("product-results-status");
+        trendingGrid.innerHTML = "";
+        bestsellersGrid.innerHTML = "";
+
+        const filtered = PRODUCTS.filter(matchesProduct);
+        const trending = filtered.filter(function (p) { return p.section === "trending"; });
+        const bestsellers = filtered.filter(function (p) { return p.section === "bestsellers"; });
+
+        trending.forEach(function (p) { trendingGrid.appendChild(createProductCard(p)); });
+        bestsellers.forEach(function (p) { bestsellersGrid.appendChild(createProductCard(p)); });
+
+        const total = filtered.length;
+        status.textContent = activeSearch || activeCategory
+          ? (total ? "Showing " + total + " matching product" + (total === 1 ? "" : "s") : "No products found — try another search or category")
+          : "Showing 4 curated arrivals";
+
+        [trendingGrid, bestsellersGrid].forEach(function (grid) {
+          if (!grid.children.length) {
+            const empty = document.createElement("p");
+            empty.className = "col-span-full rounded-lg border border-dashed border-light-outline-variant bg-light-surface-container-low p-8 text-center font-body text-body-md text-light-on-surface-variant";
+            empty.textContent = activeCategory === "Botanical Wellness"
+              ? "Our wellness edit is coming soon. Explore another collection for now."
+              : "No matching products in this collection.";
+            grid.appendChild(empty);
+          }
+        });
+
+        document.querySelectorAll(".add-to-cart-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const id = btn.getAttribute("data-add-id");
+            const existing = cart.find(function (item) { return item.id === id; });
+            if (existing) existing.qty = Math.min(99, existing.qty + 1);
+            else cart.push({ id: id, qty: 1 });
+            saveCart();
+            renderCart();
+
+            const label = btn.querySelector("[data-design-text-token='label-lg']");
+            if (label) {
+              label.textContent = "Added to Bag";
+              btn.disabled = true;
+              setTimeout(function () {
+                label.textContent = "Add to Cart";
+                btn.disabled = false;
+              }, 900);
+            }
+          });
+        });
+      }
+
+      function applyFilters() {
+        renderProductGrids();
+        document.getElementById("trending").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      const desktopSearch = document.getElementById("desktop-search-input");
+      const mobileSearch = document.getElementById("mobile-search-input");
+      function syncSearch(value, source) {
+        activeSearch = value;
+        activeCategory = "";
+        if (desktopSearch && source !== desktopSearch) desktopSearch.value = value;
+        if (mobileSearch && source !== mobileSearch) mobileSearch.value = value;
+        document.querySelectorAll("[data-filter-category]").forEach(function (card) {
+          card.classList.remove("ring-2", "ring-accent");
+        });
+        renderProductGrids();
+      }
+      if (mobileSearch) {
+        mobileSearch.addEventListener("input", function () { syncSearch(mobileSearch.value, mobileSearch); });
+        mobileSearch.addEventListener("keydown", function (event) {
+          if (event.key === "Enter") applyFilters();
+          if (event.key === "Escape") syncSearch("", mobileSearch);
+        });
+      }
+      if (desktopSearch) {
+        desktopSearch.addEventListener("input", function () {
+          syncSearch(desktopSearch.value, desktopSearch);
+        });
+        desktopSearch.addEventListener("keydown", function (event) {
+          if (event.key === "Enter") applyFilters();
+          if (event.key === "Escape") {
+            desktopSearch.value = "";
+            syncSearch("", desktopSearch);
+          }
+        });
+      }
+
+      document.querySelectorAll("[data-filter-category]").forEach(function (card) {
+        card.addEventListener("click", function (event) {
+          event.preventDefault();
+          activeCategory = card.getAttribute("data-filter-category") || "";
+          activeSearch = "";
+          if (desktopSearch) desktopSearch.value = "";
+          if (mobileSearch) mobileSearch.value = "";
+          document.querySelectorAll("[data-filter-category]").forEach(function (item) {
+            item.classList.remove("ring-2", "ring-accent");
+          });
+          card.classList.add("ring-2", "ring-accent");
+          applyFilters();
+        });
+      });
+
+      document.querySelectorAll('a[href="#trending"], a[href="#bestsellers"]').forEach(function (link) {
+        if (!link.hasAttribute("data-filter-category")) {
+          link.addEventListener("click", function () {
+            activeCategory = "";
+            activeSearch = "";
+            if (desktopSearch) desktopSearch.value = "";
+            if (mobileSearch) mobileSearch.value = "";
+            renderProductGrids();
+          });
+        }
+      });
+      function renderCart() {
+        const totalItems = cart.reduce(function (sum, item) { return sum + item.qty; }, 0);
+        const headerBadge = document.getElementById("header-cart-count");
+        const headerBadgeSpan = headerBadge.querySelector("span");
+        const drawerPill = document.getElementById("drawer-cart-pill");
+        const emptyState = document.getElementById("cart-empty-state");
+        const populatedState = document.getElementById("cart-populated-state");
+        const list = document.getElementById("cart-items-list");
+        const subtotalEl = document.getElementById("cart-subtotal");
+
+        headerBadgeSpan.textContent = String(totalItems);
+        if (totalItems === 0) {
+          headerBadge.setAttribute("hidden", "");
+          drawerPill.textContent = "0 items";
+          emptyState.removeAttribute("hidden");
+          populatedState.setAttribute("hidden", "");
+          return;
+        }
+
+        headerBadge.removeAttribute("hidden");
+        drawerPill.textContent = totalItems + (totalItems === 1 ? " item" : " items");
+        emptyState.setAttribute("hidden", "");
+        populatedState.removeAttribute("hidden");
+
+        list.innerHTML = "";
+        let subtotal = 0;
+
+        cart.forEach(function (entry) {
+          const product = PRODUCTS.find(function (p) { return p.id === entry.id; });
+          if (!product) return;
+          subtotal += product.price * entry.qty;
+
+          const li = document.createElement("li");
+          li.className = "flex gap-gutter-md pb-gutter-md border-b border-light-outline-variant";
+          li.innerHTML = `
+            <img src="${product.image}" alt="${product.title}" class="w-20 h-20 rounded-md object-cover bg-light-surface-container-low shrink-0">
+            <div class="flex-1 flex flex-col justify-between gap-1">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${product.title}</h4>
+                <button type="button" data-remove-id="${product.id}" aria-label="Remove ${product.title}" class="remove-item-btn text-light-on-surface-variant hover:text-light-error">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                </button>
+              </div>
+              <div class="flex items-center justify-between pt-1">
+                <div class="inline-flex items-center border border-light-outline-variant rounded-full bg-light-surface-container-low">
+                  <button type="button" data-dec-id="${product.id}" aria-label="Decrease quantity" class="dec-qty-btn w-7 h-7 flex items-center justify-center text-light-on-surface font-label text-label-md">−</button>
+                  <span class="px-2 font-label text-label-md tabular-nums" data-design-text-token="label-md">${entry.qty}</span>
+                  <button type="button" data-inc-id="${product.id}" aria-label="Increase quantity" class="inc-qty-btn w-7 h-7 flex items-center justify-center text-light-on-surface font-label text-label-md">+</button>
+                </div>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">${formatINR(product.price * entry.qty)}</span>
+              </div>
+            </div>
+          `;
+          list.appendChild(li);
+        });
+
+        subtotalEl.textContent = formatINR(subtotal);
+
+        list.querySelectorAll(".inc-qty-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const id = btn.getAttribute("data-inc-id");
+            const item = cart.find(function (c) { return c.id === id; });
+            if (item) item.qty += 1;
+            saveCart();
+            renderCart();
+          });
+        });
+
+        list.querySelectorAll(".dec-qty-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const id = btn.getAttribute("data-dec-id");
+            const item = cart.find(function (c) { return c.id === id; });
+            if (item) {
+              item.qty -= 1;
+              if (item.qty <= 0) {
+                cart = cart.filter(function (c) { return c.id !== id; });
+              }
+            }
+            saveCart();
+            renderCart();
+          });
+        });
+
+        list.querySelectorAll(".remove-item-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const id = btn.getAttribute("data-remove-id");
+            cart = cart.filter(function (c) { return c.id !== id; });
+            saveCart();
+            renderCart();
+          });
+        });
+      }
+
+      const cartDrawer = document.getElementById("cart-drawer");
+      const mobileDrawer = document.getElementById("mobile-nav-drawer");
+
+      document.getElementById("open-cart-btn").addEventListener("click", function () {
+        cartDrawer.showModal();
+      });
+
+      const accountButton = document.querySelector('button[aria-label="Account profile"]');
+      if (accountButton) {
+        accountButton.addEventListener("click", function () {
+          window.alert("Welcome to NOVA MART. Account sign-in will be available in the full store.");
+        });
+      }
+      document.getElementById("close-cart-btn").addEventListener("click", function () {
+        cartDrawer.close();
+      });
+      document.getElementById("empty-continue-btn").addEventListener("click", function () {
+        cartDrawer.close();
+      });
+      document.getElementById("clear-cart-btn").addEventListener("click", function () {
+        cart = [];
+        saveCart();
+        renderCart();
+      });
+
+      document.getElementById("checkout-btn").addEventListener("click", function () {
+        if (!cart.length) return;
+        const count = cart.reduce(function (sum, item) { return sum + item.qty; }, 0);
+        const total = cart.reduce(function (sum, item) {
+          const product = PRODUCTS.find(function (p) { return p.id === item.id; });
+          return sum + (product ? product.price * item.qty : 0);
+        }, 0);
+        window.alert(
+          "Demo checkout\\n\\n" + count + " item" + (count === 1 ? "" : "s") +
+          " in your bag\\nOrder total: " + formatINR(total) +
+          "\\n\\nThis assessment demo does not collect payment or place a real order."
+        );
+      });
+
+      document.getElementById("open-mobile-nav-btn").addEventListener("click", function () {
+        mobileDrawer.showModal();
+      });
+      document.getElementById("close-mobile-nav-btn").addEventListener("click", function () {
+        mobileDrawer.close();
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileDrawer.close();
+        });
+      });
+
+      document.getElementById("newsletter-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        document.getElementById("newsletter-feedback").classList.remove("hidden");
+        document.getElementById("newsletter-email").value = "";
+      });
+
+      saveCart();
+      renderProductGrids();
+      renderCart();
+    })();
+  </script>
+
+
+</body></html>
