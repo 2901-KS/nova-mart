@@ -169,6 +169,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     dialog::backdrop {
       background-color: rgba(15, 30, 54, 0.45);
     }
+  /* Keep mutually exclusive UI states mutually exclusive, even when a
+     * utility class (for example, flex) also sets display. */
+  [hidden] {
+    display: none !important;
+  }
   </style>
 </head>
 <body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased selection:bg-accent selection:text-on-accent" data-stitch-vh="min-h-screen===min-h-screen">
@@ -964,6 +969,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           drawerPill.textContent = "0 items";
           emptyState.removeAttribute("hidden");
           populatedState.setAttribute("hidden", "");
+          list.innerHTML = "";
+          subtotalEl.textContent = formatINR(0);
           return;
         }
 
